@@ -1,5 +1,3 @@
-mkdir -p src/components src/pages
-cat <<'EOF' > src/components/JurnalCard.tsx
 import { useState } from 'react';
 
 export interface JurnalCardProps {
@@ -47,4 +45,3 @@ export function JurnalCard({
     </article>
   );
 }
-EOF
